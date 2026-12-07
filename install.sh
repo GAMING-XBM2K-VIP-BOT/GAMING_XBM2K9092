@@ -1,6 +1,6 @@
 #!/bin/bash
 # =========================================================
-# JTG Panel - Automated Installation & Management Script
+# GAMING XBM2K Panel - Automated Installation & Management Script
 # =========================================================
 
 # Ensure running in bash
@@ -127,7 +127,7 @@ print_banner() {
     detect_sys_meta
     echo -e "
   ${EMERALD}${BOLD}╭──────────────────────────────────────────────────────────────╮
-  │  ${WHITE}██╗████████╗ ██████╗${EMERALD}   ${BOLD}${WHITE}JTG CONTROL PANEL${EMERALD}                     │
+  │  ${WHITE}██╗████████╗ ██████╗${EMERALD}   ${BOLD}${WHITE}GAMING XBM2K HOSTING PANEL${EMERALD}                     │
   │  ${WHITE}██║╚══██╔══╝██╔════╝${EMERALD}   ${CYAN}Next-Gen Minecraft Server Manager${EMERALD}          │
   │  ${WHITE}██║   ██║   ██║  ███╗${EMERALD}  ${AMBER}v3.0.0${NC}${EMERALD} · ${GREEN}Production Ready${EMERALD}                      │
   ├──────────────────────────────────────────────────────────────┤
