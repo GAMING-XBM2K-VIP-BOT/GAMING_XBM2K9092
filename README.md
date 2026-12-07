@@ -1,4 +1,4 @@
-# JTG Panel
+# GAMING XBM2K Panel
 
 Made by Jishnu
 
@@ -23,8 +23,8 @@ Menu Options:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/JishnuTheGamer/Jtg.git
-   cd Jtg
+   git clone https://github.com/GAMING-XBM2K-VIP-BOT/GAMING_XBM2K9092
+   cd GAMING_XBM2K9092
    ```
 
 2. Install dependencies:
